@@ -1,0 +1,650 @@
+[
+  {
+    "id": "D1P1",
+    "domain": "AI ML",
+    "resume": "PROFESSIONAL EXPERIENCE\nBuilt classifiers using PyTorch. Deployed inference services using Docker on AWS. Detected production model drift using distribution tests. Fine-tuned LLMs using LoRA. Evaluated classifiers using F1 and ROC AUC.",
+    "requirements": [
+      {
+        "text": "Experience developing models using PyTorch or TensorFlow.",
+        "expected": "supported"
+      },
+      {
+        "text": "Experience deploying applications using Docker and AWS.",
+        "expected": "supported"
+      },
+      {
+        "text": "Experience detecting production model drift.",
+        "expected": "supported"
+      },
+      {
+        "text": "Experience fine-tuning LLMs using LoRA.",
+        "expected": "supported"
+      },
+      {
+        "text": "Experience evaluating classification models.",
+        "expected": "supported"
+      }
+    ]
+  },
+  {
+    "id": "D1P2",
+    "domain": "AI ML",
+    "resume": "PROFESSIONAL EXPERIENCE\nTrained models using TensorFlow. Deployed Docker containers locally. Tracked business revenue KPIs. Fine-tuned an LLM with full parameter updates, not LoRA. Evaluated classifiers using precision and recall.",
+    "requirements": [
+      {
+        "text": "Experience developing models using PyTorch or TensorFlow.",
+        "expected": "supported"
+      },
+      {
+        "text": "Experience deploying applications using Docker and AWS.",
+        "expected": "partial"
+      },
+      {
+        "text": "Experience detecting production model drift.",
+        "expected": "not_established"
+      },
+      {
+        "text": "Experience fine-tuning LLMs using LoRA.",
+        "expected": "partial"
+      },
+      {
+        "text": "Experience evaluating classification models.",
+        "expected": "supported"
+      }
+    ]
+  },
+  {
+    "id": "D1P3",
+    "domain": "AI ML",
+    "resume": "PROFESSIONAL EXPERIENCE\nBuilt Tableau dashboards. Managed AWS billing. Reviewed model drift research without implementing it. Read about LoRA. Evaluated sales performance.",
+    "requirements": [
+      {
+        "text": "Experience developing models using PyTorch or TensorFlow.",
+        "expected": "not_established"
+      },
+      {
+        "text": "Experience deploying applications using Docker and AWS.",
+        "expected": "partial"
+      },
+      {
+        "text": "Experience detecting production model drift.",
+        "expected": "not_established"
+      },
+      {
+        "text": "Experience fine-tuning LLMs using LoRA.",
+        "expected": "not_established"
+      },
+      {
+        "text": "Experience evaluating classification models.",
+        "expected": "not_established"
+      }
+    ]
+  },
+  {
+    "id": "D1P4",
+    "domain": "AI ML",
+    "resume": "PROFESSIONAL EXPERIENCE\nBuilt scikit-learn classifiers. Deployed services on AWS using Docker. Implemented production drift alerts. No experience fine-tuning LLMs. Measured classifier accuracy on held-out data.",
+    "requirements": [
+      {
+        "text": "Experience developing models using PyTorch or TensorFlow.",
+        "expected": "partial"
+      },
+      {
+        "text": "Experience deploying applications using Docker and AWS.",
+        "expected": "supported"
+      },
+      {
+        "text": "Experience detecting production model drift.",
+        "expected": "supported"
+      },
+      {
+        "text": "Experience fine-tuning LLMs using LoRA.",
+        "expected": "not_established"
+      },
+      {
+        "text": "Experience evaluating classification models.",
+        "expected": "supported"
+      }
+    ]
+  },
+  {
+    "id": "D2P1",
+    "domain": "Data engineering",
+    "resume": "PROFESSIONAL EXPERIENCE\nWrote SQL queries. Built ETL pipelines orchestrated with Airflow. Processed streaming events using Kafka. Implemented schema and null checks. Built transformations using Python and Spark.",
+    "requirements": [
+      {
+        "text": "Experience writing SQL queries.",
+        "expected": "supported"
+      },
+      {
+        "text": "Experience building ETL pipelines using Airflow or Prefect.",
+        "expected": "supported"
+      },
+      {
+        "text": "Experience processing streaming data using Kafka.",
+        "expected": "supported"
+      },
+      {
+        "text": "Experience implementing data quality checks.",
+        "expected": "supported"
+      },
+      {
+        "text": "Experience using both Python and Spark.",
+        "expected": "supported"
+      }
+    ]
+  },
+  {
+    "id": "D2P2",
+    "domain": "Data engineering",
+    "resume": "PROFESSIONAL EXPERIENCE\nWrote SQL reports. Built scheduled ETL scripts in cron. Processed batch CSV files. Validated row counts and schema. Wrote Python scripts without Spark.",
+    "requirements": [
+      {
+        "text": "Experience writing SQL queries.",
+        "expected": "supported"
+      },
+      {
+        "text": "Experience building ETL pipelines using Airflow or Prefect.",
+        "expected": "partial"
+      },
+      {
+        "text": "Experience processing streaming data using Kafka.",
+        "expected": "not_established"
+      },
+      {
+        "text": "Experience implementing data quality checks.",
+        "expected": "supported"
+      },
+      {
+        "text": "Experience using both Python and Spark.",
+        "expected": "partial"
+      }
+    ]
+  },
+  {
+    "id": "D2P3",
+    "domain": "Data engineering",
+    "resume": "PROFESSIONAL EXPERIENCE\nUsed Excel pivot tables. Reviewed Airflow documentation. Attended a Kafka seminar. No data quality implementation. Used Spark for transformations, with Scala only.",
+    "requirements": [
+      {
+        "text": "Experience writing SQL queries.",
+        "expected": "not_established"
+      },
+      {
+        "text": "Experience building ETL pipelines using Airflow or Prefect.",
+        "expected": "not_established"
+      },
+      {
+        "text": "Experience processing streaming data using Kafka.",
+        "expected": "not_established"
+      },
+      {
+        "text": "Experience implementing data quality checks.",
+        "expected": "not_established"
+      },
+      {
+        "text": "Experience using both Python and Spark.",
+        "expected": "partial"
+      }
+    ]
+  },
+  {
+    "id": "D2P4",
+    "domain": "Data engineering",
+    "resume": "PROFESSIONAL EXPERIENCE\nDeveloped SQL queries and Prefect ETL flows. Built Kafka consumers for live events. Monitored missing values and duplicates. Used Python and Spark for data cleansing.",
+    "requirements": [
+      {
+        "text": "Experience writing SQL queries.",
+        "expected": "supported"
+      },
+      {
+        "text": "Experience building ETL pipelines using Airflow or Prefect.",
+        "expected": "supported"
+      },
+      {
+        "text": "Experience processing streaming data using Kafka.",
+        "expected": "supported"
+      },
+      {
+        "text": "Experience implementing data quality checks.",
+        "expected": "supported"
+      },
+      {
+        "text": "Experience using both Python and Spark.",
+        "expected": "supported"
+      }
+    ]
+  },
+  {
+    "id": "D3P1",
+    "domain": "Product management",
+    "resume": "PROFESSIONAL EXPERIENCE\nInterviewed customers about workflow problems. Ranked roadmap initiatives by value and effort. Designed randomized A/B tests and analyzed conversion. Wrote user stories with acceptance criteria. Coordinated releases with engineering teams.",
+    "requirements": [
+      {
+        "text": "Experience conducting customer interviews.",
+        "expected": "supported"
+      },
+      {
+        "text": "Experience prioritizing a product roadmap.",
+        "expected": "supported"
+      },
+      {
+        "text": "Experience designing and analyzing A/B tests.",
+        "expected": "supported"
+      },
+      {
+        "text": "Experience writing user stories and acceptance criteria.",
+        "expected": "supported"
+      },
+      {
+        "text": "Experience collaborating with engineering stakeholders.",
+        "expected": "supported"
+      }
+    ]
+  },
+  {
+    "id": "D3P2",
+    "domain": "Product management",
+    "resume": "PROFESSIONAL EXPERIENCE\nReviewed customer interview transcripts written by others. Maintained a prioritized product roadmap. Designed an A/B test but did not analyze results. Wrote user stories without acceptance criteria. Partnered with developers on requirements.",
+    "requirements": [
+      {
+        "text": "Experience conducting customer interviews.",
+        "expected": "not_established"
+      },
+      {
+        "text": "Experience prioritizing a product roadmap.",
+        "expected": "supported"
+      },
+      {
+        "text": "Experience designing and analyzing A/B tests.",
+        "expected": "partial"
+      },
+      {
+        "text": "Experience writing user stories and acceptance criteria.",
+        "expected": "partial"
+      },
+      {
+        "text": "Experience collaborating with engineering stakeholders.",
+        "expected": "supported"
+      }
+    ]
+  },
+  {
+    "id": "D3P3",
+    "domain": "Product management",
+    "resume": "PROFESSIONAL EXPERIENCE\nProcessed payroll. Managed office supplies. Read an article about A/B tests. Wrote meeting minutes. Coordinated with payroll clerks only.",
+    "requirements": [
+      {
+        "text": "Experience conducting customer interviews.",
+        "expected": "not_established"
+      },
+      {
+        "text": "Experience prioritizing a product roadmap.",
+        "expected": "not_established"
+      },
+      {
+        "text": "Experience designing and analyzing A/B tests.",
+        "expected": "not_established"
+      },
+      {
+        "text": "Experience writing user stories and acceptance criteria.",
+        "expected": "not_established"
+      },
+      {
+        "text": "Experience collaborating with engineering stakeholders.",
+        "expected": "not_established"
+      }
+    ]
+  },
+  {
+    "id": "D3P4",
+    "domain": "Product management",
+    "resume": "PROFESSIONAL EXPERIENCE\nConducted structured interviews with end users. Sequenced product initiatives based on customer impact. Compared randomized treatment and control conversion rates after designing the experiment. Defined stories and measurable conditions of satisfaction. Worked with software engineers to deliver features.",
+    "requirements": [
+      {
+        "text": "Experience conducting customer interviews.",
+        "expected": "supported"
+      },
+      {
+        "text": "Experience prioritizing a product roadmap.",
+        "expected": "supported"
+      },
+      {
+        "text": "Experience designing and analyzing A/B tests.",
+        "expected": "supported"
+      },
+      {
+        "text": "Experience writing user stories and acceptance criteria.",
+        "expected": "supported"
+      },
+      {
+        "text": "Experience collaborating with engineering stakeholders.",
+        "expected": "supported"
+      }
+    ]
+  },
+  {
+    "id": "D4P1",
+    "domain": "Finance",
+    "resume": "PROFESSIONAL EXPERIENCE\nPrepared balance sheets and income statements. Forecasted revenue and expenses. Valued companies using discounted cash flow models. Reconciled bank accounts to ledger balances. Analyzed financial results in Excel.",
+    "requirements": [
+      {
+        "text": "Experience preparing financial statements.",
+        "expected": "supported"
+      },
+      {
+        "text": "Experience performing financial forecasting.",
+        "expected": "supported"
+      },
+      {
+        "text": "Experience building discounted cash flow valuations.",
+        "expected": "supported"
+      },
+      {
+        "text": "Experience reconciling bank accounts.",
+        "expected": "supported"
+      },
+      {
+        "text": "Experience using Excel or Google Sheets for financial analysis.",
+        "expected": "supported"
+      }
+    ]
+  },
+  {
+    "id": "D4P2",
+    "domain": "Finance",
+    "resume": "PROFESSIONAL EXPERIENCE\nReviewed financial statements prepared by others. Built revenue forecasts. Calculated historical profit margins, not valuations. Matched bank transactions to ledger records. Analyzed expenses in Google Sheets.",
+    "requirements": [
+      {
+        "text": "Experience preparing financial statements.",
+        "expected": "not_established"
+      },
+      {
+        "text": "Experience performing financial forecasting.",
+        "expected": "supported"
+      },
+      {
+        "text": "Experience building discounted cash flow valuations.",
+        "expected": "not_established"
+      },
+      {
+        "text": "Experience reconciling bank accounts.",
+        "expected": "supported"
+      },
+      {
+        "text": "Experience using Excel or Google Sheets for financial analysis.",
+        "expected": "supported"
+      }
+    ]
+  },
+  {
+    "id": "D4P3",
+    "domain": "Finance",
+    "resume": "PROFESSIONAL EXPERIENCE\nPrepared marketing presentations. Forecasted weather. Read about discounted cash flow. Filed bank statements without reconciliation. Used Excel for inventory counts only.",
+    "requirements": [
+      {
+        "text": "Experience preparing financial statements.",
+        "expected": "not_established"
+      },
+      {
+        "text": "Experience performing financial forecasting.",
+        "expected": "not_established"
+      },
+      {
+        "text": "Experience building discounted cash flow valuations.",
+        "expected": "not_established"
+      },
+      {
+        "text": "Experience reconciling bank accounts.",
+        "expected": "not_established"
+      },
+      {
+        "text": "Experience using Excel or Google Sheets for financial analysis.",
+        "expected": "not_established"
+      }
+    ]
+  },
+  {
+    "id": "D4P4",
+    "domain": "Finance",
+    "resume": "PROFESSIONAL EXPERIENCE\nPrepared annual financial statements. Projected future cash flows and expenses. Estimated enterprise value by discounting projected free cash flows. Investigated differences between bank statements and cash ledgers. Built spreadsheet financial models in Excel.",
+    "requirements": [
+      {
+        "text": "Experience preparing financial statements.",
+        "expected": "supported"
+      },
+      {
+        "text": "Experience performing financial forecasting.",
+        "expected": "supported"
+      },
+      {
+        "text": "Experience building discounted cash flow valuations.",
+        "expected": "supported"
+      },
+      {
+        "text": "Experience reconciling bank accounts.",
+        "expected": "supported"
+      },
+      {
+        "text": "Experience using Excel or Google Sheets for financial analysis.",
+        "expected": "supported"
+      }
+    ]
+  },
+  {
+    "id": "D5P1",
+    "domain": "Healthcare administration",
+    "resume": "PROFESSIONAL EXPERIENCE\nScheduled patient appointments. Updated electronic health records. Submitted insurance claims. Trained clinical staff on EHR software. Protected patient information through access controls and secure handling.",
+    "requirements": [
+      {
+        "text": "Experience scheduling patient appointments.",
+        "expected": "supported"
+      },
+      {
+        "text": "Experience maintaining electronic health records.",
+        "expected": "supported"
+      },
+      {
+        "text": "Experience handling insurance claims.",
+        "expected": "supported"
+      },
+      {
+        "text": "Experience training staff on clinical software.",
+        "expected": "supported"
+      },
+      {
+        "text": "Experience protecting confidential patient information.",
+        "expected": "supported"
+      }
+    ]
+  },
+  {
+    "id": "D5P2",
+    "domain": "Healthcare administration",
+    "resume": "PROFESSIONAL EXPERIENCE\nScheduled appointments for patients. Filed paper charts only. Verified insurance eligibility but did not process claims. Attended clinical software training as a learner. Followed patient confidentiality procedures.",
+    "requirements": [
+      {
+        "text": "Experience scheduling patient appointments.",
+        "expected": "supported"
+      },
+      {
+        "text": "Experience maintaining electronic health records.",
+        "expected": "partial"
+      },
+      {
+        "text": "Experience handling insurance claims.",
+        "expected": "partial"
+      },
+      {
+        "text": "Experience training staff on clinical software.",
+        "expected": "not_established"
+      },
+      {
+        "text": "Experience protecting confidential patient information.",
+        "expected": "supported"
+      }
+    ]
+  },
+  {
+    "id": "D5P3",
+    "domain": "Healthcare administration",
+    "resume": "PROFESSIONAL EXPERIENCE\nScheduled restaurant reservations. Maintained retail inventory records. Filed auto insurance claims. Trained staff on point-of-sale software. Handled confidential employee records only.",
+    "requirements": [
+      {
+        "text": "Experience scheduling patient appointments.",
+        "expected": "not_established"
+      },
+      {
+        "text": "Experience maintaining electronic health records.",
+        "expected": "not_established"
+      },
+      {
+        "text": "Experience handling insurance claims.",
+        "expected": "not_established"
+      },
+      {
+        "text": "Experience training staff on clinical software.",
+        "expected": "not_established"
+      },
+      {
+        "text": "Experience protecting confidential patient information.",
+        "expected": "not_established"
+      }
+    ]
+  },
+  {
+    "id": "D5P4",
+    "domain": "Healthcare administration",
+    "resume": "PROFESSIONAL EXPERIENCE\nBooked clinic visits. Maintained digital patient charts in an EHR. Processed medical reimbursement submissions to insurers. Taught nurses to use clinical documentation software. Restricted access to identifiable patient records.",
+    "requirements": [
+      {
+        "text": "Experience scheduling patient appointments.",
+        "expected": "supported"
+      },
+      {
+        "text": "Experience maintaining electronic health records.",
+        "expected": "supported"
+      },
+      {
+        "text": "Experience handling insurance claims.",
+        "expected": "supported"
+      },
+      {
+        "text": "Experience training staff on clinical software.",
+        "expected": "supported"
+      },
+      {
+        "text": "Experience protecting confidential patient information.",
+        "expected": "supported"
+      }
+    ]
+  },
+  {
+    "id": "D6P1",
+    "domain": "Operations",
+    "resume": "PROFESSIONAL EXPERIENCE\nManaged stock levels and replenishment. Negotiated supplier contracts. Authored standard operating procedures. Analyzed fulfillment KPIs. Supervised staff and scheduled shifts.",
+    "requirements": [
+      {
+        "text": "Experience managing inventory.",
+        "expected": "supported"
+      },
+      {
+        "text": "Experience negotiating supplier contracts.",
+        "expected": "supported"
+      },
+      {
+        "text": "Experience creating standard operating procedures.",
+        "expected": "supported"
+      },
+      {
+        "text": "Experience analyzing operational KPIs.",
+        "expected": "supported"
+      },
+      {
+        "text": "Experience supervising staff and scheduling shifts.",
+        "expected": "supported"
+      }
+    ]
+  },
+  {
+    "id": "D6P2",
+    "domain": "Operations",
+    "resume": "PROFESSIONAL EXPERIENCE\nCounted stock and managed replenishment. Filed supplier contracts without negotiating. Followed existing procedures without authoring them. Analyzed delivery performance metrics. Scheduled shifts but did not supervise staff.",
+    "requirements": [
+      {
+        "text": "Experience managing inventory.",
+        "expected": "supported"
+      },
+      {
+        "text": "Experience negotiating supplier contracts.",
+        "expected": "not_established"
+      },
+      {
+        "text": "Experience creating standard operating procedures.",
+        "expected": "not_established"
+      },
+      {
+        "text": "Experience analyzing operational KPIs.",
+        "expected": "supported"
+      },
+      {
+        "text": "Experience supervising staff and scheduling shifts.",
+        "expected": "partial"
+      }
+    ]
+  },
+  {
+    "id": "D6P3",
+    "domain": "Operations",
+    "resume": "PROFESSIONAL EXPERIENCE\nWrote fiction. Purchased personal groceries. Read operating manuals. Tracked personal fitness metrics. Worked assigned shifts without supervisory duties.",
+    "requirements": [
+      {
+        "text": "Experience managing inventory.",
+        "expected": "not_established"
+      },
+      {
+        "text": "Experience negotiating supplier contracts.",
+        "expected": "not_established"
+      },
+      {
+        "text": "Experience creating standard operating procedures.",
+        "expected": "not_established"
+      },
+      {
+        "text": "Experience analyzing operational KPIs.",
+        "expected": "not_established"
+      },
+      {
+        "text": "Experience supervising staff and scheduling shifts.",
+        "expected": "not_established"
+      }
+    ]
+  },
+  {
+    "id": "D6P4",
+    "domain": "Operations",
+    "resume": "PROFESSIONAL EXPERIENCE\nControlled warehouse inventory and reorder points. Negotiated vendor agreement terms. Wrote documented operating instructions. Analyzed throughput and order accuracy. Led a team and prepared weekly shift rosters.",
+    "requirements": [
+      {
+        "text": "Experience managing inventory.",
+        "expected": "supported"
+      },
+      {
+        "text": "Experience negotiating supplier contracts.",
+        "expected": "supported"
+      },
+      {
+        "text": "Experience creating standard operating procedures.",
+        "expected": "supported"
+      },
+      {
+        "text": "Experience analyzing operational KPIs.",
+        "expected": "supported"
+      },
+      {
+        "text": "Experience supervising staff and scheduling shifts.",
+        "expected": "supported"
+      }
+    ]
+  }
+]

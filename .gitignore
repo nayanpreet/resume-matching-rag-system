@@ -1,6 +1,42 @@
+.venv/
 venv/
 __pycache__/
-*.pyc
+.pytest_cache/
+*.py[cod]
 .DS_Store
-faiss_store/
+.streamlit/secrets.toml
+outputs/
+data/private/
+*.pdf
+*.docx
+!docs/*.pdf
+*.jsonl
+.cache/
+.env
+
+# Secrets
+.env
+.env.*
+.streamlit/secrets.toml
+
+# Python environment
+.venv/
+venv/
+__pycache__/
+.pytest_cache/
+*.pyc
+
+# Private data and generated reports
+backups/
+*.bak
+*.pdf
+*.docx
+*.pkl
+*.faiss
+all_assessments*.json
+evaluation/baseline*.json
+evaluation/cloud*.json
+evaluation/nli_results.json
 output/
+outputs/
+.DS_Store
